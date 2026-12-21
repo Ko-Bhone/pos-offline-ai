@@ -1,0 +1,36 @@
+#Python
+__pychace__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+#Virtual enviornment
+.venv/
+venv/
+
+#IDE
+.idea/
+.vscode/
+
+#macOS
+.DS_Store
+
+#Environment variables
+.env
+.env.*
+
+#Model files
+models/*
+!models/.gitkeep
+
+#Datasets
+data/*
+!data/.gitkeep
+
+#Logs
+*.logs
+
+#Build files
+build/
+dist/
+*.egg-info/
