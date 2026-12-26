@@ -1,0 +1,42 @@
+[
+  {
+    "input": "COCA COLA 500ML",
+    "expected": "coca cola 500 ml",
+    "category": "unit_and_case"
+  },
+  {
+    "input": "  ကိုကာကိုလာ  ",
+    "expected": "ကိုကာကိုလာ",
+    "category": "whitespace"
+  },
+  {
+    "input": "ဆန် ၂၅ KG",
+    "expected": "ဆန် 25 kg",
+    "category": "myanmar_digits"
+  },
+  {
+    "input": "MILO    400G",
+    "expected": "milo 400 g",
+    "category": "mixed_format"
+  },
+  {
+    "input": "နို့မှုန့် ၅၀၀ G",
+    "expected": "နို့မှုန့် 500 g",
+    "category": "mixed_language"
+  },
+  {
+    "input": "",
+    "expected": "",
+    "category": "empty_input"
+  },
+  {
+    "input": "    ",
+    "expected": "",
+    "category": "whitespace_only"
+  },
+  {
+    "input": "7UP",
+    "expected": "7up",
+    "category": "brand_preservation"
+  }
+]
