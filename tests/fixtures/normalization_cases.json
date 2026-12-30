@@ -38,8 +38,49 @@
     "input": "7UP",
     "expected": "7up",
     "category": "brand_preservation"
+  },
+  {
+  "input": "ဆီ ၁.၅L",
+  "expected": "ဆီ 1.5 l",
+  "category": "decimal_unit"
+  },
+  {
+    "input": "3M",
+    "expected": "3m",
+    "category": "brand_preservation"
+  },
+  {
+    "input": "500ML x 2",
+    "expected": "500 ml x 2",
+    "category": "multipack"
+  },
+  {
+    "input": "A500ML",
+    "expected": "a500ml",
+    "category": "embedded_code"
+  },
+  {
+    "input": "500ML2",
+    "expected": "500ml2",
+    "category": "invalid_unit_boundary"
+  },
+  {
+    "input": "Cafe\u0301",
+    "expected": "café",
+    "category": "unicode_nfc"
+  },
+  {
+    "input": "MILO\u00a0400G",
+    "expected": "milo 400 g",
+    "category": "unicode_whitespace"
+  },
+  {
+    "input": "နို့မှုန့်\n၅၀၀G",
+    "expected": "နို့မှုန့် 500 g",
+    "category": "newline_handling"
   }
-]
+  ]
+
 
 
 

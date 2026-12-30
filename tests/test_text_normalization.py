@@ -14,9 +14,10 @@ def test_normalize_text(case):
     result = normalize_text(case["input"])
     assert result == case["expected"]
 
-def test_invalid_input():
+@pytest.mark.parametrize("value", [None, 123, 1.5, True, [], {}])
+def test_invalid_input(value):
     with pytest.raises(TypeError):
-        normalize_text(None)
+        normalize_text(value)
 
 def test_idempotency():
     text = "   ကိုကာကိုလာ   ၅၀၀ML"
