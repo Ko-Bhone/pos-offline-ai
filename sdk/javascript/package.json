@@ -1,0 +1,12 @@
+{
+  "name": "pos-ai-normalizer",
+  "version": "0.1.0",
+  "description": "Offline Myanmar text normalization SKD for POS application",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "private": true,
+  "files": ["src"],
+  "scripts": {
+    "test" : "node --test"
+  }
+}
