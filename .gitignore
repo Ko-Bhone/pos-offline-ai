@@ -34,3 +34,9 @@ data/*
 build/
 dist/
 *.egg-info/
+
+#JavaScript dependencies
+node_models/
+
+#Generated SDK packages
+/sdk/javascript/*.tgz
