@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const {normalizeText} = require("../src")
 
 const cases = require(
-    "../../../../tests/fixtures/normalization_cases.json"
+    "../../../../tests/fixtures/text_normalization/cases.json"
 );
 
 cases.forEach((item, index) => {

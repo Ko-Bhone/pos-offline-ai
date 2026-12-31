@@ -19,13 +19,9 @@ venv/
 .env
 .env.*
 
-#Model files
-models/*
-!models/.gitkeep
-
-#Datasets
-data/*
-!data/.gitkeep
+#Local datasets and model artifacts
+/data/
+/models/
 
 #Logs
 *.logs

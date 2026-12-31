@@ -3,8 +3,7 @@ from pos_ai.features.text_normalization import normalize_text
 import json
 from pathlib import Path
 
-DATA_PATH = (Path(__file__).parent / "fixtures" / "normalization_cases.json")
-
+DATA_PATH = (Path(__file__).parent / "fixtures" / "text_normalization"/"cases.json")
 
 with DATA_PATH.open(encoding="utf-8") as f:
     CASES = json.load(f)

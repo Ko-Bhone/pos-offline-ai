@@ -5,7 +5,7 @@ from pos_ai.features.text_normalization import normalize_text
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
 
-DATA_PATH = ROOT_DIR / "tests/fixtures/normalization_cases.json"
+DATA_PATH = ROOT_DIR / "tests/fixtures/text_normalization/cases.json"
 
 
 def benchmark():

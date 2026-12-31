@@ -4,7 +4,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
-DATA_PATH = (ROOT_DIR / "tests/fixtures/normalization_cases.json")
+DATA_PATH = (ROOT_DIR / "tests/fixtures/text_normalization/cases.json")
 
 def analyze_dataset():
      with DATA_PATH.open(encoding="utf-8") as file:
