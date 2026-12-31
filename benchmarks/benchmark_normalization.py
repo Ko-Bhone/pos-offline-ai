@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 from time import perf_counter
+
 from pos_ai.features.text_normalization import normalize_text
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
@@ -13,7 +14,7 @@ def benchmark():
         cases = json.load(file)
 
     products = [case["input"] for case in cases]
-    products = (products * 10000) [:10000]
+    products = (products * 10000)[:10000]
 
     start = perf_counter()
     result = [normalize_text(product) for product in products]
@@ -24,6 +25,6 @@ def benchmark():
     print(f"Products/seconds: {len(result) / elapsed:.2f}")
     print(f"Average latency: {elapsed / len(result) * 1000:.4f} ms")
 
+
 if __name__ == "__main__":
     benchmark()
-

@@ -1,6 +1,6 @@
-import unicodedata
 import re
 import string
+import unicodedata
 
 MYANMAR_DIGITS = str.maketrans("၀၁၂၃၄၅၆၇၈၉", "0123456789")
 

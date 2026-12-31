@@ -1,6 +1,5 @@
-import platform
-import sys
 from pos_ai.features.text_normalization import normalize_text
+
 
 def main():
     # print("=" * 40)
@@ -19,7 +18,7 @@ def main():
         "MILO    400G",
         "ဆီ  1.5L",
         "7Up",
-        "3M"
+        "3M",
     ]
 
     for product in products:
