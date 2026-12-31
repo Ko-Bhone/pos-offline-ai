@@ -39,4 +39,5 @@ dist/
 node_models/
 
 #Generated SDK packages
-/sdk/javascript/*.tgz
+/sdk/**/*.tgz
+
