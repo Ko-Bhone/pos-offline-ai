@@ -1,35 +1,110 @@
-# Offline POS AI Engine
+# Offline POS AI Toolkit
 
-A modular offline AI engine for mobile
-Point of Sale (POS) applications.
+A modular, offline-first AI toolkit for
+React Native Point of Sale (POS) applications.
 
-## Project Status
+## Objectives
 
-Early development / Python prototype.
+- Offline inference
+- No mandatory paid AI APIs
+- Modular feature development
+- Independent SDK distribution
+- Lightweight mobile deployment
+- Maintainable and extensible architecture
 
-## Planned Features
+## Feature Status
 
-- Myanmar Speech-to-Text
-- Voice Product Search
-- Intent and Entity Extraction
-- Offline AI Inference
-- Mobile Model Optimization
+| Feature | Status |
+|---|---|
+| Myanmar & Text Normalization | SDK available |
+| Smart Product Search | Planned |
+| Semantic Search | Planned |
+| Sales Forecasting | Planned |
+| Stock-out Prediction | Planned |
+| Overstock Detection | Planned |
+| Product Recommendation | Planned |
 
-## Development Environment
+React Native production integration is pending.
 
-- Python 3.12.10
-- macOS
-- Apple Silicon
-- PyCharm
+## Technology Stack
 
-## Quick Start
+- Python 3.12
+- JavaScript
+- Node.js and npm
+- Pytest
+- Ruff
+- Git and GitHub
 
-Create and activate a virtual environment,
-then run:
+## Project Structure
 
-    python main.py
+```text
+src/          Python feature implementations
+sdk/          JavaScript SDK packages
+tests/        Python tests and shared fixtures
+benchmarks/   Performance evaluation
+examples/     Usage demonstrations
+scripts/      Development utilities
+docs/         Technical documentation
+```
 
-## Deployment
+## Python Setup
 
-Mobile integration will be implemented
-after the target framework is confirmed.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[dev]"
+```
+
+## Run Python Tests
+
+```bash
+python -m pytest -q
+```
+
+## Run JavaScript Tests
+
+```bash
+npm --prefix sdk/javascript/text-normalization test
+```
+
+## Run Normalization Demo
+
+```bash
+python examples/demo_text_normalization.py
+```
+
+## Run Benchmark
+
+```bash
+python benchmarks/benchmark_normalization.py
+```
+
+## Build JavaScript SDK
+
+```bash
+cd sdk/javascript/text-normalization
+npm pack
+```
+
+## Offline Deployment
+
+Python is used for development, experimentation,
+and reference implementations.
+
+JavaScript SDK packages are intended for
+on-device React Native execution.
+
+The text normalization SDK requires no
+backend server or internet connection at runtime.
+
+## Feature Development
+
+See [Feature Development Guide](docs/FEATURE_DEVELOPMENT.md).
+
+## Current Limitations
+
+- Real POS data validation is pending.
+- React Native device testing is pending.
+- Zawgyi conversion is not implemented.
+- Future ML/DL features require separate
+  model and runtime evaluation.
