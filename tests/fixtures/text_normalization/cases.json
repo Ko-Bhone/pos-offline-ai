@@ -78,6 +78,46 @@
     "input": "နို့မှုန့်\n၅၀၀G",
     "expected": "နို့မှုန့် 500 g",
     "category": "newline_handling"
+  },
+    {
+    "input": "  အ   ချိ  ု   မ ှ  ု  န်  ့",
+    "expected": "အချိုမှုန့်",
+    "category": "myanmar_broken_whitespace"
+  },
+  {
+    "input": "ဆ န်",
+    "expected": "ဆန်",
+    "category": "myanmar_whitespace"
+  },
+  {
+    "input": "နွား နို့",
+    "expected": "နွားနို့",
+    "category": "myanmar_whitespace"
+  },
+  {
+    "input": "Royal   နို့ မှု န့်",
+    "expected": "royal နို့မှုန့်",
+    "category": "mixed_language_whitespace"
+  },
+  {
+    "input": "အ ချို မှု န့် ၅၀၀g",
+    "expected": "အချိုမှုန့် 500 g",
+    "category": "myanmar_whitespace_with_unit"
+  },
+  {
+    "input": "Coca   Cola",
+    "expected": "coca cola",
+    "category": "english_whitespace_preservation"
+  },
+  {
+    "input": "အချိုမှုန့်",
+    "expected": "အချိုမှုန့်",
+    "category": "myanmar_valid_input"
+  },
+  {
+    "input": "နို့\tမှု\nန့်",
+    "expected": "နို့မှုန့်",
+    "category": "myanmar_control_whitespace"
   }
   ]
 
