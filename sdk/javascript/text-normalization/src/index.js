@@ -8,6 +8,12 @@ const WHITESPACE_PATTERN =
 const UNIT_PATTERN =
     /(^|[^a-z0-9])([0-9]+(?:\.[0-9]+)?) *(kg|mg|ml|g|l)(?![a-z0-9])/g;
 
+const MYANMAR_WHITESPACE_PATTERN =
+    /(?<=[\u1000-\u102A\u102B-\u103E]) +(?=[\u1000-\u102A\u102B-\u103E])/gu;
+
+const MYANMAR_ORDER_PATTERN =
+    /\u103A\u1037/gu;
+
 function normalizeUnicode(text) {
     return text.normalize("NFC");
 }
@@ -33,6 +39,14 @@ function normalizeUnits(text) {
     return text.replace(UNIT_PATTERN, "$1$2 $3");
 }
 
+function normalizeMyanmarWhitespace(text){
+    return text.replace(MYANMAR_WHITESPACE_PATTERN, "");
+}
+
+function normalizeMyanmarOrder(text){
+    return text.replace(MYANMAR_ORDER_PATTERN, "\u1037\u103A")
+}
+
 function normalizeText(text) {
     if (typeof text !== "string") {
         throw new TypeError("Input must be a string")
@@ -43,6 +57,8 @@ function normalizeText(text) {
     text = normalizeDigits(text);
     text = normalizeWhitespace(text);
     text = normalizeUnits(text);
+    text = normalizeMyanmarWhitespace(text);
+    text = normalizeMyanmarOrder(text);
 
     return text;
 
